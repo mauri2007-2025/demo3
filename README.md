@@ -1,6 +1,6 @@
 # Gestor de Tareas — Cola de Prioridad (Max-Heap) y Árbol AVL
 
-Sistema de escritorio desarrollado en **Java (Swing)** para la gestión de tareas de productividad, integrando un **montículo binario máximo (Max-Heap)** para priorización urgente y un **árbol AVL** para indexación y búsqueda eficiente por identificador único (`O(log n)`).
+Sistema de escritorio desarrollado en **Java (Swing)** para la gestión de tareas de productividad, integrando un **montículo binario máximo (Max-Heap)** para priorización urgente y un **árbol AVL** para indexación y búsqueda eficiente por identificador único (`O(log n)`). Para iniciar el programa simplemente hay que ejecutarlo en el IDE a traves de VentanaPrincipal (El proyecto lo realizamos en Intellij IDEA, por ende hicimos uso de JavaFx). 
 
 ## Estructura del Proyecto
 
@@ -19,3 +19,4 @@ src/main/java/com/tareas/
 │   └── PruebasConsola.java     # Casos de prueba automatizados en consola
 └── ui/
     └── VentanaPrincipal.java   # Interfaz gráfica en Java Swing
+
